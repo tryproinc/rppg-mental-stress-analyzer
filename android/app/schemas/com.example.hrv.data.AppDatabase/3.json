@@ -1,0 +1,328 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 3,
+    "identityHash": "2435155b3a59165fd16c3a1c4e6ae4fb",
+    "entities": [
+      {
+        "tableName": "profiles",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`driverId` TEXT NOT NULL, `name` TEXT NOT NULL, `createdAt` TEXT NOT NULL, `updatedAt` TEXT NOT NULL, PRIMARY KEY(`driverId`))",
+        "fields": [
+          {
+            "fieldPath": "driverId",
+            "columnName": "driverId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updatedAt",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "driverId"
+          ]
+        },
+        "indices": [],
+        "foreignKeys": []
+      },
+      {
+        "tableName": "sessions",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`sessionId` TEXT NOT NULL, `driverId` TEXT NOT NULL, `isGuest` INTEGER NOT NULL, `mode` TEXT NOT NULL, `rppgMode` TEXT NOT NULL, `startedAt` TEXT NOT NULL, `endedAt` TEXT NOT NULL, `usedSec` REAL NOT NULL, `hrBpm` REAL NOT NULL, `rmssdMs` REAL NOT NULL, `sdnnMs` REAL NOT NULL, `pnn50Pct` REAL NOT NULL, `lfHf` REAL NOT NULL, `snrDb` REAL NOT NULL, `fpsEffective` REAL NOT NULL, `beatCount` INTEGER NOT NULL, `rmssdZ` REAL NOT NULL, `lfHfZ` REAL NOT NULL, `hrZ` REAL NOT NULL, `resultScore` REAL NOT NULL, `resultLevel` INTEGER NOT NULL, `resultLabel` TEXT NOT NULL, `reliabilityScore` REAL NOT NULL, `reliabilityLevel` INTEGER NOT NULL, `reliabilityLabel` TEXT NOT NULL, `pitchJitterDeg` REAL NOT NULL DEFAULT 0, `yawJitterDeg` REAL NOT NULL DEFAULT 0, `rollJitterDeg` REAL NOT NULL DEFAULT 0, `pitchDriftDeg` REAL NOT NULL DEFAULT 0, `yawDriftDeg` REAL NOT NULL DEFAULT 0, `rollDriftDeg` REAL NOT NULL DEFAULT 0, `stabilityScore` REAL NOT NULL DEFAULT 0, `stabilityLevel` INTEGER NOT NULL DEFAULT 0, `stabilityLabel` TEXT NOT NULL DEFAULT '', `pulseSnr` REAL NOT NULL DEFAULT 0, `hrStdBpm` REAL NOT NULL DEFAULT -1, `calLevel` INTEGER NOT NULL, `calLabel` TEXT NOT NULL, `label` TEXT NOT NULL, `notes` TEXT NOT NULL, PRIMARY KEY(`sessionId`))",
+        "fields": [
+          {
+            "fieldPath": "sessionId",
+            "columnName": "sessionId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "driverId",
+            "columnName": "driverId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "isGuest",
+            "columnName": "isGuest",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "mode",
+            "columnName": "mode",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rppgMode",
+            "columnName": "rppgMode",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startedAt",
+            "columnName": "startedAt",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endedAt",
+            "columnName": "endedAt",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "usedSec",
+            "columnName": "usedSec",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "hrBpm",
+            "columnName": "hrBpm",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rmssdMs",
+            "columnName": "rmssdMs",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sdnnMs",
+            "columnName": "sdnnMs",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pnn50Pct",
+            "columnName": "pnn50Pct",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lfHf",
+            "columnName": "lfHf",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "snrDb",
+            "columnName": "snrDb",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fpsEffective",
+            "columnName": "fpsEffective",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "beatCount",
+            "columnName": "beatCount",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rmssdZ",
+            "columnName": "rmssdZ",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lfHfZ",
+            "columnName": "lfHfZ",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "hrZ",
+            "columnName": "hrZ",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "resultScore",
+            "columnName": "resultScore",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "resultLevel",
+            "columnName": "resultLevel",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "resultLabel",
+            "columnName": "resultLabel",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "reliabilityScore",
+            "columnName": "reliabilityScore",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "reliabilityLevel",
+            "columnName": "reliabilityLevel",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "reliabilityLabel",
+            "columnName": "reliabilityLabel",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pitchJitterDeg",
+            "columnName": "pitchJitterDeg",
+            "affinity": "REAL",
+            "notNull": true,
+            "defaultValue": "0"
+          },
+          {
+            "fieldPath": "yawJitterDeg",
+            "columnName": "yawJitterDeg",
+            "affinity": "REAL",
+            "notNull": true,
+            "defaultValue": "0"
+          },
+          {
+            "fieldPath": "rollJitterDeg",
+            "columnName": "rollJitterDeg",
+            "affinity": "REAL",
+            "notNull": true,
+            "defaultValue": "0"
+          },
+          {
+            "fieldPath": "pitchDriftDeg",
+            "columnName": "pitchDriftDeg",
+            "affinity": "REAL",
+            "notNull": true,
+            "defaultValue": "0"
+          },
+          {
+            "fieldPath": "yawDriftDeg",
+            "columnName": "yawDriftDeg",
+            "affinity": "REAL",
+            "notNull": true,
+            "defaultValue": "0"
+          },
+          {
+            "fieldPath": "rollDriftDeg",
+            "columnName": "rollDriftDeg",
+            "affinity": "REAL",
+            "notNull": true,
+            "defaultValue": "0"
+          },
+          {
+            "fieldPath": "stabilityScore",
+            "columnName": "stabilityScore",
+            "affinity": "REAL",
+            "notNull": true,
+            "defaultValue": "0"
+          },
+          {
+            "fieldPath": "stabilityLevel",
+            "columnName": "stabilityLevel",
+            "affinity": "INTEGER",
+            "notNull": true,
+            "defaultValue": "0"
+          },
+          {
+            "fieldPath": "stabilityLabel",
+            "columnName": "stabilityLabel",
+            "affinity": "TEXT",
+            "notNull": true,
+            "defaultValue": "''"
+          },
+          {
+            "fieldPath": "pulseSnr",
+            "columnName": "pulseSnr",
+            "affinity": "REAL",
+            "notNull": true,
+            "defaultValue": "0"
+          },
+          {
+            "fieldPath": "hrStdBpm",
+            "columnName": "hrStdBpm",
+            "affinity": "REAL",
+            "notNull": true,
+            "defaultValue": "-1"
+          },
+          {
+            "fieldPath": "calLevel",
+            "columnName": "calLevel",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "calLabel",
+            "columnName": "calLabel",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "label",
+            "columnName": "label",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "notes",
+            "columnName": "notes",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "sessionId"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_sessions_driverId_startedAt",
+            "unique": false,
+            "columnNames": [
+              "driverId",
+              "startedAt"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_sessions_driverId_startedAt` ON `${TABLE_NAME}` (`driverId`, `startedAt`)"
+          }
+        ],
+        "foreignKeys": []
+      }
+    ],
+    "views": [],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '2435155b3a59165fd16c3a1c4e6ae4fb')"
+    ]
+  }
+}

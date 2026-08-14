@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 履歴CSVエクスポート(共有)用に公開するディレクトリ。 -->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path name="exports" path="exports/" />
+    <!-- 研究送信用の暗号化CSV(Zip)の一時置き場。exports/とは別ディレクトリにして、
+         通常CSV出力(CsvExporter)側のクリーンアップと競合しないようにしている。 -->
+    <cache-path name="research" path="research/" />
+</paths>

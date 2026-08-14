@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ランチャーアイコンの前景層。心拍モニターの脈波(ECG風の折れ線)を描く。
+  Adaptive Iconのセーフゾーン(108dp中央の直径66dp円)に収まるよう、
+  主要な点はすべて中心(54,54)から半径30以内に収めている。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M24,54 L40,54 L46,30 L54,78 L62,46 L70,54 L84,54"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+</vector>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ランチャーアイコンの背景色(深いティール系、心拍/医療機器を連想させる落ち着いた色)。 -->
+    <color name="ic_launcher_background">#0B4F5C</color>
+</resources>
